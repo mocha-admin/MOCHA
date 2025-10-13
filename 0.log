@@ -1,0 +1,51 @@
+2025-10-03T12:03:18.777Z [INFO] ----------------------enter generate_upgrade_plan_for_java_project----------------------
+2025-10-03T12:03:20.440Z [INFO] Copilot user info:{
+  "access_type_sku": "monthly_subscriber_quota",
+  "analytics_tracking_id": "0ed907999c0a92ae026136ccad683557",
+  "assigned_date": "2025-08-28T19:49:03+09:00",
+  "can_signup_for_limited": false,
+  "chat_enabled": true,
+  "copilot_plan": "individual",
+  "organization_login_list": [],
+  "organization_list": [],
+  "quota_reset_date": "2025-11-01",
+  "quota_snapshots": {
+    "chat": {
+      "entitlement": 0,
+      "overage_count": 0,
+      "overage_permitted": false,
+      "percent_remaining": 100,
+      "quota_id": "chat",
+      "quota_remaining": 0,
+      "remaining": 0,
+      "unlimited": true,
+      "timestamp_utc": "2025-10-03T12:03:20.369Z"
+    },
+    "completions": {
+      "entitlement": 0,
+      "overage_count": 0,
+      "overage_permitted": false,
+      "percent_remaining": 100,
+      "quota_id": "completions",
+      "quota_remaining": 0,
+      "remaining": 0,
+      "unlimited": true,
+      "timestamp_utc": "2025-10-03T12:03:20.369Z"
+    },
+    "premium_interactions": {
+      "entitlement": 300,
+      "overage_count": 0,
+      "overage_permitted": false,
+      "percent_remaining": 100,
+      "quota_id": "premium_interactions",
+      "quota_remaining": 300,
+      "remaining": 300,
+      "unlimited": false,
+      "timestamp_utc": "2025-10-03T12:03:20.369Z"
+    }
+  },
+  "quota_reset_date_utc": "2025-11-01T00:00:00.000Z"
+}
+2025-10-03T12:03:20.445Z [WARN] "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.
+2025-10-03T12:03:20.447Z [ERROR] error invoking tool generate_upgrade_plan_for_java_project: UserError: "GitHub Copilot app modernization - upgrade for Java" and its tools are only available for GitHub Copilot "Pro", "Pro+", "Business" and "Enterprise" plans.. Please upgrade your GitHub Copilot plan to use this feature or upgrading this project using other tools you prefer.
+2025-10-03T12:03:20.451Z [INFO] ----------------------exit generate_upgrade_plan_for_java_project----------------------
